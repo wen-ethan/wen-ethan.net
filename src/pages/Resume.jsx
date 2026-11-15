@@ -61,7 +61,7 @@ export default function Resume() {
                   <ul>
                     <li>Live speaker-labeled accessibility captions generated fully on-device by two streaming CoreML models (Parakeet ASR, Sortformer diarization) synced on a shared audio clock, running ~0.6s behind real time.</li>
                     <li>On-device summarization via Apple Intelligence Foundation Models and translation into six languages.</li>
-                    <li>Built with a three-person team and submitted to the App Store; review appeal pending.</li>
+                    <li>Built with a three-person team and published to the App Store.</li>
                   </ul>
                 </div>
               </div>
@@ -143,7 +143,7 @@ export default function Resume() {
                 <h3 className="project-title">Skills</h3>
                 <strong>Hardware & Digital Design</strong>
                 <div className="resume-skills mb-3">
-                  {['Verilog', 'RTL design', 'Yosys / nextpnr / IceStorm', 'Icarus Verilog / GTKWave', 'Lattice iCE40', 'Arduino / ESP32'].map(s => (
+                  {['Verilog', 'RTL design', 'Yosys / nextpnr / IceStorm', 'Icarus Verilog / GTKWave', 'Lattice iCE40', 'Arduino / ESP32', 'Oscilloscope / Multimeter'].map(s => (
                     <span key={s}>{s}</span>
                   ))}
                 </div>
