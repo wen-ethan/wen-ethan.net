@@ -38,7 +38,7 @@ export default function Relay() {
 
           <div className="project-content">
             <p>
-              Relay is built in Flutter by a five-person team run startup-style, where each engineer owns systems end to end rather than assigned tickets. I own three: the friendship graph, the concerts system, and messaging. It's pre-launch, so most of the work so far has been deciding how those systems should behave before they have users to break them.
+              Relay is built in Flutter by a five-person team run startup-style, where each engineer owns systems end to end rather than assigned tickets. I own four: the friendship graph, the concerts system, messaging, and gamification. It's pre-launch, so most of the work so far has been deciding how those systems should behave before they have users to break them.
             </p>
             <p>
               Each system started as an engineering design doc before any code — how the data is modeled in Firestore, which writes have to be transactional, what the security rules enforce, and how the feature holds up under abuse or unexpected scale. One doc caught a set of non-transactional writes that would have left records inconsistent in production. Writing the docs first has been the most useful habit on the project.

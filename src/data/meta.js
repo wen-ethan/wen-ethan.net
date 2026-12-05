@@ -47,7 +47,7 @@ export function fullTitle(title) {
 export function prerenderRoutes() {
   return [
     ...Object.keys(STATIC),
-    ...projects.map((p) => `/projects/${p.slug}`),
+    ...projects.filter((p) => !p.hidden).map((p) => `/projects/${p.slug}`),
     ...writing.filter((w) => !w.draft).map((w) => w.path),
   ]
 }

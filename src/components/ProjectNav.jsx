@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { projects } from '../data/projects'
+import { visibleProjects as projects } from '../data/projects'
 
 // Prev / next links between project pages, so a reader who finishes one is
 // not dropped back to the index to pick again. Walks the shared list in its

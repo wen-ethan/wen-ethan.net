@@ -13,6 +13,7 @@ import SerialVgaDisplay from './pages/projects/SerialVgaDisplay'
 import SerialVgaWriteup from './pages/projects/SerialVgaWriteup'
 import EchoAssist from './pages/projects/EchoAssist'
 import Relay from './pages/projects/Relay'
+import Masuno from './pages/projects/Masuno'
 import SpatialComputing from './pages/projects/SpatialComputing'
 import ApPhysicsC from './pages/projects/ApPhysicsC'
 import GoogleFormAutofill from './pages/projects/GoogleFormAutofill'
@@ -64,6 +65,7 @@ export default function App() {
         <Route path="/projects/serial-vga-display/writeup" element={<SerialVgaWriteup />} />
         <Route path="/projects/echoassist" element={<EchoAssist />} />
         <Route path="/projects/relay" element={<Relay />} />
+        <Route path="/projects/masuno" element={<Masuno />} />
         <Route path="/projects/spatial-computing" element={<SpatialComputing />} />
         <Route path="/projects/ap-physics-c" element={<ApPhysicsC />} />
         <Route path="/projects/google-form-autofill" element={<GoogleFormAutofill />} />

@@ -82,9 +82,9 @@ export default function Resume() {
 
                 <div className="resume-entry">
                   <strong>Everyone Can Code Chicago</strong> <span className="resume-meta">Chicago, IL</span><br />
-                  <span className="resume-meta">Software Engineer Intern, Sept 2026 - Present · iOS App Dev & ML Program, Jun 2026 - Jul 2026</span>
+                  <span className="resume-meta">Software Engineer Intern (App Accelerator), Sept 2026 - Present · iOS App Dev & ML Program, Jun 2026 - Jul 2026</span>
                   <ul>
-                    <li>App Accelerator (one of 24 selected): building an iOS app on a small product team through App Store launch.</li>
+                    <li>Shipped masUNO v0.9 to the App Store: SwiftUI and Supabase for a college game-finder app, on a 4-person team.</li>
                     <li>Summer program: advanced to the second round of the Apple-judged showcase, top 12 of 56 teams.</li>
                   </ul>
                 </div>
@@ -155,7 +155,7 @@ export default function Resume() {
                 </div>
                 <strong>Frameworks & Tools</strong>
                 <div className="resume-skills mb-3">
-                  {['SwiftUI', 'CoreML', 'Flutter', 'Firebase / Firestore', 'Next.js / React', 'Git', 'Xcode', 'LaTeX'].map(s => (
+                  {['SwiftUI', 'CoreML', 'Flutter', 'Firebase / Firestore', 'Supabase', 'Next.js / React', 'Git', 'Xcode', 'LaTeX'].map(s => (
                     <span key={s}>{s}</span>
                   ))}
                 </div>

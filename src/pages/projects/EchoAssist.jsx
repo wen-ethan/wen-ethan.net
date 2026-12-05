@@ -63,6 +63,7 @@ export default function EchoAssist() {
             <div className="project-links">
               <a className="button is-link is-light" href="https://github.com/wen-ethan/EchoAssist" target="_blank" rel="noreferrer">GitHub Repo</a>
               <a className="button is-link is-light" href="https://www.youtube.com/live/KPH9C-T3cUA?si=ffLACIMfcsSosuJY&t=2208" target="_blank" rel="noreferrer">Pitch Presentation</a>
+              <a className="button is-link is-light" href="https://apps.apple.com/us/app/echoassist/id6798802105" target="_blank" rel="noreferrer">App Store</a>
             </div>
 
             <div className="project-footer">

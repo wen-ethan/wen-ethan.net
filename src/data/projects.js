@@ -5,7 +5,9 @@
 //
 // `featured` projects get the large image cards; the rest go in the compact
 // "Other things I've made" section. `writeup` is the path to a long-form post
-// when one exists.
+// when one exists. `hidden: true` keeps a project routed (so it can be
+// previewed at its URL) but off the Projects page, prev/next, prerender and
+// the sitemap, like a draft post.
 
 export const projects = [
   {
@@ -29,10 +31,20 @@ export const projects = [
   {
     slug: 'relay',
     title: 'Relay',
-    description: 'Cross-platform Flutter music-sharing app built by a five-person team, where I helped build the friendship, concerts, and messaging systems and the Firestore design docs behind them.',
+    description: 'Cross-platform Flutter music-sharing app built by a five-person team, where I built the friendship, concerts, messaging, and gamification systems and the Firestore design docs behind them.',
     image: '/projects/relay/messaging_ui.png',
     date: '2026 – present',
     featured: true,
+  },
+  {
+    slug: 'masuno',
+    title: 'masUNO',
+    description: 'Invite-only iOS app that shows Tec de Monterrey students the pickup games near campus that are one or two players short, built in SwiftUI on Supabase by a four-person team and live on the App Store.',
+    image: '/projects/masuno/masuno_thumbnail.jpg',
+    imageRight: true,
+    date: 'Fall 2026 – present',
+    featured: true,
+    hidden: true,
   },
   {
     slug: 'spatial-computing',
@@ -44,20 +56,19 @@ export const projects = [
     slug: 'ap-physics-c',
     title: 'AP Physics C Notes',
     description: "Built a clean notes website for AP Physics C: E&M while prepping for the AP exam and learning HTML/CSS along the way.",
-    // TODO: confirm. Assumed senior-year exam prep; the resume does not date it.
     date: '2025',
   },
   {
     slug: 'google-form-autofill',
     title: 'Google Form Autofill',
     description: 'Created a Google Apps Script workflow that turns form responses into auto-filled, ready-to-submit PDFs.',
-    // TODO: confirm. Built for NCHS in high school; the resume does not date it.
     date: '2024',
   },
 ]
 
-export const featuredProjects = projects.filter((p) => p.featured)
-export const sideProjects = projects.filter((p) => !p.featured)
+export const visibleProjects = projects.filter((p) => !p.hidden)
+export const featuredProjects = visibleProjects.filter((p) => p.featured)
+export const sideProjects = visibleProjects.filter((p) => !p.featured)
 
 export function findProject(slug) {
   return projects.find((p) => p.slug === slug)
