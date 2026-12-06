@@ -143,7 +143,7 @@ export default function Resume() {
                 <h3 className="project-title">Skills</h3>
                 <strong>Hardware & Digital Design</strong>
                 <div className="resume-skills mb-3">
-                  {['Verilog', 'RTL design', 'Yosys / nextpnr / IceStorm', 'Icarus Verilog / GTKWave', 'Lattice iCE40', 'Arduino / ESP32', 'Oscilloscope / Multimeter'].map(s => (
+                  {['Verilog', 'RTL design', 'Yosys / nextpnr / IceStorm', 'Icarus Verilog / GTKWave', 'Lattice iCE40', 'Arduino / ESP32', 'Oscilloscope / Multimeter', 'Vivado'].map(s => (
                     <span key={s}>{s}</span>
                   ))}
                 </div>
