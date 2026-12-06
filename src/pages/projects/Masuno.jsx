@@ -7,12 +7,14 @@ import ProjectNav from '../../components/ProjectNav'
 import { findProject } from '../../data/projects'
 import '../../styles/project-page.css'
 
-// Screens come from the app's own screenshot mode (`-screenshots YES` in the
-// masUNO repo), which swaps in invented people and fixed times.
+// Screens come from the 1.0 build's screenshot mode (`-screenshots YES` in the
+// masUNO repo), which swaps in invented people and fixed times. Each slide puts
+// three of them in Apple's silver iPhone 18 Pro bezel on the app's neutral
+// background, set in Nunito per the masUNO design system.
 const slides = [
-  { src: '/projects/masuno/masuno_thumbnail.jpg', alt: 'masUNO: finding a plan on the map, joining it, and the group chat' },
-  { src: '/projects/masuno/host_a_plan.jpg', alt: 'masUNO: making a plan, the joined plan, and the Me screen' },
-  { src: '/projects/masuno/props.jpg', alt: 'masUNO 1.0: a wrapped plan, giving props, and the Top teammates leaderboard' },
+  { src: '/projects/masuno/masuno_thumbnail.jpg', alt: 'masUNO: open spots on the map, a plan with Count me in, and the group chat' },
+  { src: '/projects/masuno/host_a_plan.jpg', alt: 'masUNO: making a plan, a joined plan, and the Me screen with upcoming plans' },
+  { src: '/projects/masuno/props.jpg', alt: 'masUNO 1.0: online lobbies in Chicagoland, giving props, and the Top teammates list' },
 ]
 
 export default function Masuno() {
@@ -37,10 +39,13 @@ export default function Masuno() {
 
           <div className="project-content">
             <p>
-              masUNO puts the pickup games around Tec de Monterrey on a map, but only the ones that are one or two players short: basketball, soccer, tennis, volleyball and padel. You see who's going and how many spots are left, tap "Count me in", and show up. Hosting your own takes under a minute, and everyone in it gets a group chat and a heads-up if the time or place changes. It's invite-only for Tec students, with a friend's invite code or a waitlist to get in.
+              <em>Más uno</em> is Spanish for "plus one." masUNO puts the plans near campus that are a player or two short on a map: pickup basketball, soccer, tennis, volleyball and padel, and with 1.0, online lobbies for games like Valorant and League of Legends. You see who's going and how many spots are left, tap "Count me in", and you're in, with a group chat for the plan and a heads-up if the time or place changes. Hosting one takes under a minute. It's only for verified university students, starting at Tec de Monterrey.
             </p>
             <p>
-              We're a four-person team in <a href="https://www.eccchicago.org/" target="_blank" rel="noreferrer">Everyone Can Code Chicago</a>'s App Accelerator, and I'm the iOS engineer: every SwiftUI screen, the Swift data layer over our Supabase backend, and the App Store submissions. We shipped three App Store versions in November (0.5, 0.6 and 0.9). The fiddliest part was the last open spot: joining updates the phone instantly and rolls back if the server says someone else took it first. Version 1.0, with esports and post-game props, launches December 16.
+              It came out of <a href="https://www.eccchicago.org/2026-startup-to-1000.html" target="_blank" rel="noreferrer">Everyone Can Code Chicago's App Accelerator: Startup to 1000</a>, a 12-week program where 24 participants each gave a 90-second pitch, the top six ideas became product teams, and each team had to ship an iOS app and a website and work toward its first 1,000 users. On our team of four, I'm the iOS engineer: every SwiftUI screen and the app's design system in code, the Swift data layer over our Supabase backend, group chat, and the App Store submissions. I also built most of the website, including a waitlist that stays in sync with the app's invite queue.
+            </p>
+            <p>
+              Our first App Store release, 0.9, went out in November, with Spanish (Mexico) as the primary language and English second. The fiddliest part was the last open spot: joining updates the phone instantly and rolls back if the server says someone else took it first. The app supports light and dark mode, and a unit test checks that every text color passes WCAG AA contrast in both. Version 1.0 is coming soon, with esports lobbies, Illinois Tech as a second campus and post-game props.
             </p>
 
             <div className="project-links">

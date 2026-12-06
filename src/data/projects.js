@@ -39,12 +39,11 @@ export const projects = [
   {
     slug: 'masuno',
     title: 'masUNO',
-    description: 'Invite-only iOS app that shows Tec de Monterrey students the pickup games near campus that are one or two players short, built in SwiftUI on Supabase by a four-person team and live on the App Store.',
+    description: 'iOS app that shows university students the plans near them that are a player or two short, from pickup games to esports lobbies, built in SwiftUI on Supabase by a four-person team and live on the App Store.',
     image: '/projects/masuno/masuno_thumbnail.jpg',
     imageRight: true,
     date: 'Fall 2026 – present',
     featured: true,
-    hidden: true,
   },
   {
     slug: 'spatial-computing',

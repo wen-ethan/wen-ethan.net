@@ -44,6 +44,7 @@ export default function About() {
                 <li>Currently enrolled in Contemporary Logic Design (Verilog) and Introduction to Programming Systems (C) at Princeton.</li>
                 <li>Course assistant for COS 126, Princeton's introductory computer science course.</li>
                 <li>Tech lead for Tinker, the hardware subteam of Princeton University Robotics Club (PURC), working on restoring and repairing vintage electronics.</li>
+                <li>iOS engineer for <Link to="/projects/masuno">masUNO</Link> in Everyone Can Code Chicago's App Accelerator. 0.9 is on the App Store, and 1.0 is coming soon.</li>
                 <li>Shipping the friendship, concerts, messaging, and gamification systems for <Link to="/projects/relay">Relay</Link>, and building frontend for HoagieHelp with Hoagie Club.</li>
                 <li>Looking for a summer 2027 internship in embedded systems or digital design. If I sound like a good fit, <a href="mailto:wen.ethann@gmail.com">please say hi</a>!</li>
               </ul>
