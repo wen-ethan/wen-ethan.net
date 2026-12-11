@@ -118,6 +118,13 @@
     line-height: 1.65;
 }
 
+/* Bulma zeroes paragraph margins, which ran a project's paragraphs together
+   into one block. Scoped to the project page grid so the Projects and Resume
+   cards, which also use .project-content, are untouched. */
+.project-grid .project-content p + p {
+    margin-top: 1em;
+}
+
 /* Inline links in project prose, matching .blog-body links. Scoped to <p>
    so the pill buttons below the text are untouched. */
 .project-content p a {
@@ -235,12 +242,25 @@
 .carousel-prev { left: 0.5rem; }
 .carousel-next { right: 0.5rem; }
 
-/* Show arrows on hover for desktop */
+/* Show arrows on hover for desktop, and whenever focus is inside the
+   carousel so keyboard users can see the arrow they have tabbed to. */
 @media (hover: hover) and (pointer: fine) {
     .project-carousel:hover .carousel-prev,
     .project-carousel:hover .carousel-next {
         opacity: 1;
     }
+}
+
+.project-carousel:focus-within .carousel-prev,
+.project-carousel:focus-within .carousel-next {
+    opacity: 1;
+}
+
+.carousel-prev:focus-visible,
+.carousel-next:focus-visible,
+.indicator:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 2px;
 }
 
 /* Indicators */

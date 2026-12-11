@@ -466,7 +466,7 @@ body {
     gap: 0.5rem;
     font-size: 0.8rem;
     letter-spacing: 0.02em;
-    color: rgba(255, 255, 255, 0.5);
+    color: rgba(255, 255, 255, 0.8);
     margin-bottom: 0.35rem;
 }
 
@@ -487,7 +487,7 @@ body {
 .project-description {
     font-size: 1rem;
     line-height: 1.4;
-    color: rgba(255, 255, 255, 0.7);
+    color: rgba(255, 255, 255, 0.85);
     max-width: 60ch;
     text-wrap: pretty;
 }
@@ -549,7 +549,7 @@ body {
 
 .side-projects-note {
     font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.55);
+    color: rgba(255, 255, 255, 0.8);
     margin-bottom: 1.25rem;
     text-align: center;
 }
@@ -591,7 +591,7 @@ body {
 .side-card-description {
     font-size: 0.9rem;
     line-height: 1.5;
-    color: rgba(255, 255, 255, 0.65);
+    color: rgba(255, 255, 255, 0.85);
     text-wrap: pretty;
 }
 
@@ -640,7 +640,7 @@ body {
 .writing-card-summary {
     font-size: 1rem;
     line-height: 1.5;
-    color: rgba(255, 255, 255, 0.7);
+    color: rgba(255, 255, 255, 0.85);
     max-width: 70ch;
     margin-bottom: 1rem;
     text-wrap: pretty;
